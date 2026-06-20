@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Cursor + Claude Project
 
-## Getting Started
+## SQL Query/Schema for Updates
 
-First, run the development server:
+- Refer to the db folder:
+  - schema.sql for the SQL schema
+  - prod_readiness.md for notes on how I would update the schema processes to be prod-ready
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## Key Decisions & Trade-Offs
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- Loaded the mock JSON via client-side fetch (not static import) to mirror 
+how a real API call would work later
+- UX improvement: added bulk selection + update since sometimes tickets are tied to the same issue, so if a resolution is reached for that singular issue, we can update all the alarms associated at once
+- Used Claude and Cursor due to my familiarity and trust with the two tools
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## AI Tool Usage
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Tools: Claude Sonnet 4.6, Cursor (agent mode free plan)
+- Claude: planning out steps, generating prompts to use in Cursor, verification plans to ensure each step in Cursor avoided unexpected behaviour + mitigation strategies if this every occurred
+  - Overrode Claude at times during environment setup if I already had some stuff already installed, such as the ESLint extension. I also went against Claude and chose Cursor for this project rather than VS Code. I have previous familiarity with Cursor from an earlier internship.
+- Cursor: scaffolding, mock data generation, the filter/sort/drawer/status-update implementation, bulk select/update, styling
 
-## Learn More
+## Next Steps for Production
 
-To learn more about Next.js, take a look at the following resources:
+- Real backend (see db/schema.sql) instead of in-memory state
+- Add in logging to be able to undo update actions
+- Upgrade the AI models so I could merely stick with just Cursor itself (I was at the mercy of the free plan)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
