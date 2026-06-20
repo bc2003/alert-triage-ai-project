@@ -1,0 +1,1802 @@
+[
+  {
+    "id": "ALT-00067",
+    "title": "SQL injection attempt blocked",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-20T19:21:38.921Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00118",
+    "title": "Phishing email link clicked",
+    "severity": "medium",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-20T17:17:57.435Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00163",
+    "title": "Unusual data exfiltration volume",
+    "severity": "medium",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-20T12:16:28.802Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00063",
+    "title": "DNS query to DGA domain",
+    "severity": "medium",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-20T10:53:52.527Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00014",
+    "title": "Privilege escalation attempt",
+    "severity": "medium",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-06-20T07:48:07.451Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00155",
+    "title": "Shadow copy deletion detected",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-20T04:47:52.342Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00180",
+    "title": "Suspicious file download from external source",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-20T03:01:19.289Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00059",
+    "title": "Unusual data exfiltration volume",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-20T02:19:50.438Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00020",
+    "title": "Suspicious PowerShell execution",
+    "severity": "low",
+    "status": "resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-19T17:31:05.969Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00136",
+    "title": "Suspicious registry modification",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-19T16:18:08.621Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00177",
+    "title": "Anomalous login from new geolocation",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-19T12:34:46.624Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00184",
+    "title": "Brute force attack detected",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-19T09:43:36.600Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00117",
+    "title": "Suspicious registry modification",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-19T08:59:29.975Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00019",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "high",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-19T04:21:13.481Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00119",
+    "title": "Brute force attack detected",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-19T02:28:55.541Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00132",
+    "title": "Suspicious file download from external source",
+    "severity": "medium",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-19T01:47:12.616Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00129",
+    "title": "Anomalous login from new geolocation",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-19T01:32:50.419Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00086",
+    "title": "Lateral movement via SMB",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-19T01:19:01.657Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00058",
+    "title": "Privilege escalation attempt",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-18T23:10:18.805Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00098",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "medium",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-18T21:32:03.990Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00048",
+    "title": "Outbound connection to known bad IP",
+    "severity": "low",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-06-18T09:09:57.836Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00070",
+    "title": "Shadow copy deletion detected",
+    "severity": "high",
+    "status": "resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-18T07:02:50.636Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00029",
+    "title": "Suspicious scheduled task created",
+    "severity": "medium",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-18T05:20:53.720Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00095",
+    "title": "Command and control beacon detected",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-18T04:52:18.505Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00039",
+    "title": "Brute force attack detected",
+    "severity": "medium",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-18T01:35:45.152Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00031",
+    "title": "SQL injection attempt blocked",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-18T00:40:41.335Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00195",
+    "title": "Unusual after-hours login activity",
+    "severity": "medium",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-17T21:20:05.032Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00087",
+    "title": "DNS query to DGA domain",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-17T15:07:31.972Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00007",
+    "title": "Phishing email link clicked",
+    "severity": "low",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-17T02:32:21.402Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00107",
+    "title": "Port scan from internal host",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-16T19:26:17.116Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00036",
+    "title": "Malware detected on endpoint",
+    "severity": "medium",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-16T18:50:17.745Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00051",
+    "title": "Anomalous login from new geolocation",
+    "severity": "low",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-16T13:05:41.913Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00196",
+    "title": "Disabled security agent detected",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-16T10:45:37.182Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00178",
+    "title": "Tor exit node connection",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-16T10:00:29.909Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00175",
+    "title": "Brute force attack detected",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-16T07:51:36.146Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00147",
+    "title": "Phishing email link clicked",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-06-16T03:41:22.216Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00154",
+    "title": "Multiple failed login attempts",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-16T01:21:40.503Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00128",
+    "title": "Disabled security agent detected",
+    "severity": "high",
+    "status": "resolved",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-16T00:32:13.910Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00040",
+    "title": "Unauthorized admin access",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-15T21:14:37.771Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00101",
+    "title": "Credential dumping activity",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-15T19:33:08.633Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00199",
+    "title": "DNS query to DGA domain",
+    "severity": "medium",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-15T19:25:35.522Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00032",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-15T10:51:02.153Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00041",
+    "title": "Unusual data exfiltration volume",
+    "severity": "low",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-06-15T10:38:33.271Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00164",
+    "title": "Anomalous login from new geolocation",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-15T02:37:54.781Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00072",
+    "title": "Unusual data exfiltration volume",
+    "severity": "high",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-14T22:45:29.940Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00187",
+    "title": "Suspicious PowerShell execution",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-14T17:41:15.472Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00092",
+    "title": "Privilege escalation attempt",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-14T16:44:04.458Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00004",
+    "title": "Outbound connection to known bad IP",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-06-13T19:36:47.753Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00115",
+    "title": "Suspicious PowerShell execution",
+    "severity": "high",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-13T17:20:27.655Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00013",
+    "title": "Port scan from internal host",
+    "severity": "high",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-06-13T13:56:43.733Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00158",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "high",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-13T13:09:56.435Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00141",
+    "title": "Unusual data exfiltration volume",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-13T11:39:52.800Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00181",
+    "title": "Unusual after-hours login activity",
+    "severity": "low",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-13T09:25:54.588Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00168",
+    "title": "SQL injection attempt blocked",
+    "severity": "low",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-13T08:18:11.402Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00138",
+    "title": "Unauthorized admin access",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-13T06:55:32.511Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00146",
+    "title": "Phishing email link clicked",
+    "severity": "high",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-06-12T23:04:24.441Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00183",
+    "title": "Suspicious PowerShell execution",
+    "severity": "low",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-12T17:27:34.788Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00130",
+    "title": "Tor exit node connection",
+    "severity": "high",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-12T12:06:19.141Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00053",
+    "title": "Unusual after-hours login activity",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-12T10:57:38.032Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00161",
+    "title": "Suspicious registry modification",
+    "severity": "high",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-12T06:25:41.094Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00103",
+    "title": "Lateral movement via SMB",
+    "severity": "medium",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-12T06:21:46.188Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00182",
+    "title": "Ransomware behavior indicators",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-12T02:59:21.999Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00021",
+    "title": "Suspicious registry modification",
+    "severity": "medium",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-12T02:25:18.552Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00080",
+    "title": "Phishing email link clicked",
+    "severity": "high",
+    "status": "resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-11T21:35:10.113Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00090",
+    "title": "Ransomware behavior indicators",
+    "severity": "high",
+    "status": "resolved",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-11T21:11:04.243Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00078",
+    "title": "Unusual data exfiltration volume",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-11T21:08:37.296Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00089",
+    "title": "Tor exit node connection",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-11T20:51:06.901Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00140",
+    "title": "SQL injection attempt blocked",
+    "severity": "low",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-11T20:29:12.528Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00052",
+    "title": "Port scan from internal host",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-11T20:27:38.161Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00137",
+    "title": "SQL injection attempt blocked",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-11T20:00:03.884Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00071",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-11T15:56:47.058Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00185",
+    "title": "Suspicious registry modification",
+    "severity": "medium",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-11T12:53:17.502Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00045",
+    "title": "Malware detected on endpoint",
+    "severity": "medium",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-11T10:45:13.710Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00028",
+    "title": "SQL injection attempt blocked",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-11T10:17:37.051Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00012",
+    "title": "Ransomware behavior indicators",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-11T09:21:44.036Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00123",
+    "title": "Anomalous login from new geolocation",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-11T02:39:18.372Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00022",
+    "title": "Multiple failed login attempts",
+    "severity": "medium",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-11T01:49:39.040Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00188",
+    "title": "Suspicious PowerShell execution",
+    "severity": "medium",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-10T16:13:59.107Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00066",
+    "title": "Phishing email link clicked",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-10T15:23:22.880Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00006",
+    "title": "Unusual data exfiltration volume",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-10T14:26:34.920Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00003",
+    "title": "SQL injection attempt blocked",
+    "severity": "low",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-10T04:22:24.839Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00160",
+    "title": "Multiple failed login attempts",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-10T00:51:54.889Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00060",
+    "title": "Disabled security agent detected",
+    "severity": "medium",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-09T23:52:12.706Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00121",
+    "title": "Suspicious file download from external source",
+    "severity": "medium",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-06-09T20:53:57.860Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00091",
+    "title": "Suspicious registry modification",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-09T20:13:11.285Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00131",
+    "title": "Suspicious scheduled task created",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-09T17:58:58.474Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00042",
+    "title": "Ransomware behavior indicators",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-09T08:05:43.888Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00094",
+    "title": "Port scan from internal host",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-09T08:03:53.027Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00050",
+    "title": "Ransomware behavior indicators",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-09T07:33:29.901Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00114",
+    "title": "Tor exit node connection",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-09T06:40:45.290Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00016",
+    "title": "Malware detected on endpoint",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-09T05:54:09.376Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00108",
+    "title": "Anomalous login from new geolocation",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-08T19:07:27.705Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00189",
+    "title": "Suspicious PowerShell execution",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-08T12:35:06.804Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00110",
+    "title": "Unauthorized admin access",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-06-07T23:24:05.241Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00105",
+    "title": "Tor exit node connection",
+    "severity": "medium",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-07T17:58:13.381Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00057",
+    "title": "Anomalous login from new geolocation",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-07T16:05:32.307Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00197",
+    "title": "Privilege escalation attempt",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-07T14:13:36.303Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00027",
+    "title": "Privilege escalation attempt",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-07T12:42:00.846Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00167",
+    "title": "Unusual data exfiltration volume",
+    "severity": "medium",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-06-07T09:27:52.104Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00166",
+    "title": "Unusual after-hours login activity",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-07T06:07:25.156Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00061",
+    "title": "Port scan from internal host",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-06-07T03:55:35.259Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00096",
+    "title": "Suspicious scheduled task created",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-06T23:57:31.410Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00082",
+    "title": "Suspicious file download from external source",
+    "severity": "high",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-06T19:56:02.967Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00018",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "medium",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-06T18:56:52.907Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00169",
+    "title": "Outbound connection to known bad IP",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-06T07:33:33.685Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00100",
+    "title": "Command and control beacon detected",
+    "severity": "high",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-06T06:36:54.002Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00171",
+    "title": "Outbound connection to known bad IP",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-06T03:54:39.394Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00062",
+    "title": "Suspicious scheduled task created",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-06T01:37:43.554Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00083",
+    "title": "Port scan from internal host",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-06-05T19:32:46.816Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00191",
+    "title": "Suspicious PowerShell execution",
+    "severity": "high",
+    "status": "resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-05T17:49:21.534Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00034",
+    "title": "Suspicious scheduled task created",
+    "severity": "medium",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-06-05T04:58:18.877Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00008",
+    "title": "Command and control beacon detected",
+    "severity": "low",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-04T23:56:31.145Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00069",
+    "title": "Unauthorized admin access",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-04T16:29:40.810Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00010",
+    "title": "Ransomware behavior indicators",
+    "severity": "low",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-06-04T16:17:25.611Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00081",
+    "title": "Brute force attack detected",
+    "severity": "low",
+    "status": "resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-04T08:54:19.543Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00104",
+    "title": "Disabled security agent detected",
+    "severity": "medium",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-04T01:24:59.590Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00076",
+    "title": "Tor exit node connection",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-03T10:05:02.725Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00084",
+    "title": "SQL injection attempt blocked",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-03T03:54:47.543Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00200",
+    "title": "Port scan from internal host",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-03T03:35:06.701Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00148",
+    "title": "Multiple failed login attempts",
+    "severity": "high",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-03T02:21:42.424Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00106",
+    "title": "Shadow copy deletion detected",
+    "severity": "high",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-03T01:33:23.735Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00035",
+    "title": "Malware detected on endpoint",
+    "severity": "medium",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-02T22:39:57.089Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00157",
+    "title": "Lateral movement via SMB",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Palo Alto",
+    "createdAt": "2026-06-02T22:20:35.444Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00046",
+    "title": "Suspicious scheduled task created",
+    "severity": "high",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-06-02T19:24:57.830Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00120",
+    "title": "Port scan from internal host",
+    "severity": "medium",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-06-02T05:26:44.806Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00198",
+    "title": "Command and control beacon detected",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-02T04:04:18.403Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00065",
+    "title": "Malware detected on endpoint",
+    "severity": "low",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-06-02T03:18:11.097Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00127",
+    "title": "Privilege escalation attempt",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-02T02:50:05.783Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00075",
+    "title": "Lateral movement via SMB",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-06-01T18:27:14.894Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00111",
+    "title": "Ransomware behavior indicators",
+    "severity": "high",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-31T21:13:26.024Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00079",
+    "title": "Lateral movement via SMB",
+    "severity": "high",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-31T19:10:52.804Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00049",
+    "title": "Lateral movement via SMB",
+    "severity": "medium",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-31T19:04:08.830Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00009",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-31T15:01:01.922Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00015",
+    "title": "Suspicious registry modification",
+    "severity": "medium",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-31T10:33:52.289Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00173",
+    "title": "SQL injection attempt blocked",
+    "severity": "low",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-05-31T08:29:07.294Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00133",
+    "title": "Suspicious file download from external source",
+    "severity": "medium",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-31T04:20:47.444Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00172",
+    "title": "Suspicious PowerShell execution",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-31T03:37:38.441Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00085",
+    "title": "Malware detected on endpoint",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-05-31T02:46:17.120Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00165",
+    "title": "Command and control beacon detected",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-05-30T19:13:45.107Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00151",
+    "title": "Malware detected on endpoint",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-30T17:23:58.582Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00144",
+    "title": "Anomalous login from new geolocation",
+    "severity": "medium",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-30T16:08:13.375Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00174",
+    "title": "Anomalous login from new geolocation",
+    "severity": "medium",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-05-30T16:01:46.620Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00064",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "low",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-30T14:23:47.663Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00054",
+    "title": "Suspicious PowerShell execution",
+    "severity": "high",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-05-30T12:40:35.993Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00011",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "high",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-30T09:13:33.316Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00038",
+    "title": "Lateral movement via SMB",
+    "severity": "low",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-30T08:51:38.548Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00194",
+    "title": "Unauthorized admin access",
+    "severity": "low",
+    "status": "resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-30T07:17:28.106Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00153",
+    "title": "Unusual after-hours login activity",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-30T06:19:39.704Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00186",
+    "title": "Privilege escalation attempt",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-29T22:35:54.125Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00017",
+    "title": "Credential dumping activity",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-29T19:29:08.903Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00126",
+    "title": "Unusual after-hours login activity",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-05-29T18:31:22.456Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00134",
+    "title": "Phishing email link clicked",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-29T18:24:55.686Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00150",
+    "title": "Malware detected on endpoint",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-29T11:50:38.371Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00156",
+    "title": "DNS query to DGA domain",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-29T02:53:12.803Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00112",
+    "title": "Unauthorized admin access",
+    "severity": "low",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-28T22:54:20.027Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00135",
+    "title": "Anomalous login from new geolocation",
+    "severity": "low",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-28T18:56:05.905Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00093",
+    "title": "Credential dumping activity",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-05-28T16:09:25.508Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00097",
+    "title": "Command and control beacon detected",
+    "severity": "high",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-28T07:10:13.734Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00190",
+    "title": "DNS query to DGA domain",
+    "severity": "medium",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-05-28T07:06:52.931Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00077",
+    "title": "Lateral movement via SMB",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-28T02:36:54.061Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00102",
+    "title": "Kerberos golden ticket attempt",
+    "severity": "medium",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-27T23:17:28.861Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00139",
+    "title": "Privilege escalation attempt",
+    "severity": "high",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-27T22:34:41.302Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00056",
+    "title": "Suspicious file download from external source",
+    "severity": "low",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-05-27T20:30:14.536Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00109",
+    "title": "Lateral movement via SMB",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-27T18:14:42.318Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00192",
+    "title": "Disabled security agent detected",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-27T13:38:43.515Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00116",
+    "title": "Suspicious file download from external source",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-27T13:05:28.719Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00176",
+    "title": "Unusual data exfiltration volume",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Splunk",
+    "createdAt": "2026-05-27T08:38:52.932Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00002",
+    "title": "Shadow copy deletion detected",
+    "severity": "high",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-27T05:35:08.972Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00073",
+    "title": "Anomalous login from new geolocation",
+    "severity": "high",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-05-27T04:46:40.993Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00099",
+    "title": "Multiple failed login attempts",
+    "severity": "low",
+    "status": "investigating",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-26T14:09:55.231Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00170",
+    "title": "Suspicious scheduled task created",
+    "severity": "low",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-26T10:47:50.517Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00179",
+    "title": "Shadow copy deletion detected",
+    "severity": "low",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-26T05:44:02.648Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00037",
+    "title": "Port scan from internal host",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-26T05:18:23.605Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00124",
+    "title": "Phishing email link clicked",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-26T03:31:05.083Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00145",
+    "title": "Ransomware behavior indicators",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-26T02:10:24.347Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00162",
+    "title": "SQL injection attempt blocked",
+    "severity": "high",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-25T15:07:48.125Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00068",
+    "title": "Credential dumping activity",
+    "severity": "low",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-25T12:09:10.917Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00033",
+    "title": "Malware detected on endpoint",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-25T01:36:30.388Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00047",
+    "title": "SQL injection attempt blocked",
+    "severity": "low",
+    "status": "investigating",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-25T01:15:05.353Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00088",
+    "title": "Multiple failed login attempts",
+    "severity": "high",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-25T00:49:48.308Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00025",
+    "title": "Tor exit node connection",
+    "severity": "high",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-05-25T00:12:13.284Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00122",
+    "title": "Command and control beacon detected",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-24T22:52:55.304Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00001",
+    "title": "Brute force attack detected",
+    "severity": "high",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-24T19:15:10.886Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00030",
+    "title": "Phishing email link clicked",
+    "severity": "low",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-24T14:57:28.222Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00043",
+    "title": "Port scan from internal host",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-24T14:14:06.193Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00125",
+    "title": "Credential dumping activity",
+    "severity": "medium",
+    "status": "investigating",
+    "source": "Splunk",
+    "createdAt": "2026-05-24T12:58:22.911Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00159",
+    "title": "Brute force attack detected",
+    "severity": "low",
+    "status": "resolved",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-24T10:43:39.548Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00055",
+    "title": "Unauthorized admin access",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-23T16:37:46.912Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00143",
+    "title": "Multiple failed login attempts",
+    "severity": "medium",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-23T16:08:19.312Z",
+    "assignee": null
+  },
+  {
+    "id": "ALT-00152",
+    "title": "Suspicious PowerShell execution",
+    "severity": "high",
+    "status": "resolved",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-23T11:16:00.059Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00024",
+    "title": "Tor exit node connection",
+    "severity": "medium",
+    "status": "open",
+    "source": "CrowdStrike",
+    "createdAt": "2026-05-23T10:44:31.484Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00193",
+    "title": "Privilege escalation attempt",
+    "severity": "medium",
+    "status": "open",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-23T10:28:48.350Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00142",
+    "title": "Command and control beacon detected",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-23T09:20:26.500Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00113",
+    "title": "Suspicious scheduled task created",
+    "severity": "high",
+    "status": "open",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-23T03:59:22.118Z",
+    "assignee": "Morgan Lee"
+  },
+  {
+    "id": "ALT-00023",
+    "title": "Lateral movement via SMB",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Microsoft Defender",
+    "createdAt": "2026-05-23T01:59:24.046Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00005",
+    "title": "Unauthorized admin access",
+    "severity": "low",
+    "status": "investigating",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-22T20:14:16.217Z",
+    "assignee": "Taylor Nguyen"
+  },
+  {
+    "id": "ALT-00074",
+    "title": "Suspicious PowerShell execution",
+    "severity": "high",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-22T19:17:36.883Z",
+    "assignee": "Sam Patel"
+  },
+  {
+    "id": "ALT-00026",
+    "title": "Multiple failed login attempts",
+    "severity": "medium",
+    "status": "resolved",
+    "source": "Palo Alto",
+    "createdAt": "2026-05-22T19:10:02.134Z",
+    "assignee": "Jordan Kim"
+  },
+  {
+    "id": "ALT-00149",
+    "title": "DNS query to DGA domain",
+    "severity": "low",
+    "status": "open",
+    "source": "SentinelOne",
+    "createdAt": "2026-05-22T17:16:21.041Z",
+    "assignee": "Alex Rivera"
+  },
+  {
+    "id": "ALT-00044",
+    "title": "SQL injection attempt blocked",
+    "severity": "high",
+    "status": "open",
+    "source": "Splunk",
+    "createdAt": "2026-05-22T14:29:48.806Z",
+    "assignee": "Alex Rivera"
+  }
+]
